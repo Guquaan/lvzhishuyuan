@@ -1,0 +1,41 @@
+:root {
+    --primary: #00BFA5;
+    --secondary: #0288D1;
+    --dark: #263238;
+}
+
+body {
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa 0%, #b2ebf2 100%);
+    min-height: 100vh;
+}
+
+.navbar {
+    background: var(--dark) !important;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,191,165,0.15);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,191,165,0.25);
+}
+
+.btn-primary {
+    background: var(--primary);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #00897B;
+}
+
+.table thead {
+    background: var(--primary);
+    color: white;
+}
